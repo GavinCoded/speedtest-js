@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-main: #0b0d11;
+  --bg-card: #14171e;
+  --bg-elevated: #1a1e28;
+  --text-primary: #e8edf5;
+  --text-muted: #6b7280;
+  --accent: #3b82f6;
+  --border: #1e222d;
+  --radius: 14px;
+}
+
+html[data-theme="dark"] {
+  --pico-background-color: var(--bg-main);
+  --pico-card-background-color: var(--bg-card);
+  --pico-color: var(--text-primary);
+  --pico-muted-color: var(--text-muted);
+}
+
+* {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg-main);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main.container {
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+header h1 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+#start-btn, #retest-btn {
+  width: 180px;
+  margin: 1.5rem auto;
+  display: block;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  padding: 0.65rem 1.5rem;
+}

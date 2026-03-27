@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>LAN Speed Test</title>
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        />
+        <link rel="stylesheet" href="/css/base.css" />
+        <link rel="stylesheet" href="/css/gauge.css" />
+        <link rel="stylesheet" href="/css/cards.css" />
+        <link rel="stylesheet" href="/css/summary.css" />
+    </head>
+    <body>
+        <main class="container">
+            <header>
+                <h1>Speed Test</h1>
+            </header>
+            <div id="test-view">
+                <section class="gauge-wrap">
+                    <svg id="gauge" viewBox="0 0 200 130" class="gauge-svg">
+                        <path
+                            class="gauge-bg"
+                            d="M20,120 A80,80 0 0,1 180,120"
+                        />
+                        <path
+                            id="gauge-fill"
+                            class="gauge-fill"
+                            d="M20,120 A80,80 0 0,1 180,120"
+                        />
+                    </svg>
+                    <div class="gauge-reading">
+                        <span id="gauge-val">0</span>
+                        <span id="gauge-unit" class="unit">Mbps</span>
+                    </div>
+                    <p id="test-phase" class="phase">Ready</p>
+                </section>
+                <button id="start-btn" class="contrast">Start Test</button>
+                <section class="results" id="results">
+                    <article class="result-card" id="card-dl">
+                        <span class="label">Download</span>
+                        <span class="value" id="val-dl">&mdash;</span>
+                        <span class="unit">Mbps</span>
+                    </article>
+                    <article class="result-card" id="card-ul">
+                        <span class="label">Upload</span>
+                        <span class="value" id="val-ul">&mdash;</span>
+                        <span class="unit">Mbps</span>
+                    </article>
+                    <article class="result-card" id="card-ping">
+                        <span class="label">Ping</span>
+                        <span class="value" id="val-ping">&mdash;</span>
+                        <span class="unit">ms</span>
+                    </article>
+                    <article class="result-card" id="card-jitter">
+                        <span class="label">Jitter</span>
+                        <span class="value" id="val-jitter">&mdash;</span>
+                        <span class="unit">ms</span>
+                    </article>
+                </section>
+            </div>
+            <div id="summary-view" class="hidden"></div>
+        </main>
+        <script type="module" src="/js/app.js"></script>
+    </body>
+</html>
